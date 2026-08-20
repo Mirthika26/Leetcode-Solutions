@@ -6,7 +6,7 @@ This repository contains my Java solutions to LeetCode Array problems. The solut
 
 The repository is organized based on DSA patterns, starting with the Two Sum Pattern.
 
-📂 Current Pattern: Two Sum Pattern
+📂 Pattern 1: Two Sum Pattern
 Problems Included
 1. LeetCode 1 – Two Sum
 2. LeetCode 167 – Two Sum II: Input Array Is Sorted
@@ -15,6 +15,10 @@ Problems Included
 5. Leetcode 1670 - Max number of k sum pair
 6. Leetcode 2006 - Count Number of Pairs With Absolute Difference K
 7. Leetcode 15 - 3Sum
+
+📂 Pattern 2: Two Sum Pattern
+Problems Included
+1. Leetcode 1480 - Running sum of 1D array
 
 These problems cover important concepts such as:
 - HashMap
