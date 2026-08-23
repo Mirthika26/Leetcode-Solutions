@@ -19,6 +19,7 @@ Problems Included
 📂 Pattern 2: Two Sum Pattern
 Problems Included
 1. Leetcode 1480 - Running sum of 1D array
+2. Leetcode 724 - Find pivot index 
 
 These problems cover important concepts such as:
 - HashMap
